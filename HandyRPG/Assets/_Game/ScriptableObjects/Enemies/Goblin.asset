@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 0}
+  m_Script: {class: EnemyData, namespace: HandyRPG.Data, assemblyName: Assembly-CSharp}
+  m_Name: Goblin
+  m_EditorClassIdentifier: 
+  enemyName: Goblin
+  tier: 0
+  behavior: 0
+  prefab: {fileID: 0}
+  health: 30
+  attack: 10
+  defense: 2
+  moveSpeed: 3.5
+  detectionRadius: 8
+  attackRange: 1.2
+  attackCooldown: 1.5
+  goldMin: 5
+  goldMax: 15
+  xpReward: 25
+  itemDropChances: []
+  possibleDrops: []
+  healthScalePerFloor: 0.12
+  attackScalePerFloor: 0.08

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 0}
+  m_Script: {class: CharacterData, namespace: HandyRPG.Data, assemblyName: Assembly-CSharp}
+  m_Name: Warrior
+  m_EditorClassIdentifier: 
+  characterName: Warrior
+  description: A strong melee fighter with high defense
+  portrait: {fileID: 0}
+  prefab: {fileID: 0}
+  baseHealth: 120
+  baseAttack: 18
+  baseDefense: 8
+  moveSpeed: 4.5
+  attackSpeed: 0.8
+  attackRange: 1.5
+  healthPerLevel: 12
+  attackPerLevel: 2
+  defensePerLevel: 1
+  startingSkills: []
+  ultimateSkill: {fileID: 0}
+  loreText: A veteran warrior who has seen countless battles.
